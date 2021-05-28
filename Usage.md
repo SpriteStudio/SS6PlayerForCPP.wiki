@@ -65,7 +65,8 @@ SS6PCppのソース群は、下記のディレクトリ構成になっていま�
 
 ## CMakeでのビルド方法
 
-**v1.1.0 ではCMakeによるビルドに問題があるため、VisualStudioのソリューションファイル(SS6PlayerForCpp.sln)にてビルドをお願いします。**
+2021/05/28対応済みです。  
+~~v1.1.0 ではCMakeによるビルドに問題があるため、VisualStudioのソリューションファイル(SS6PlayerForCpp.sln)にてビルドをお願いします。~~
 
 <a id="OpenGLでのビルド方法"></a>
 
