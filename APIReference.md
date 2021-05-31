@@ -774,8 +774,6 @@ SpriteStudio6::DrawCommandListInvalid（実体はnullptr） ... 失敗（エラ�
 本クラスで再生中のアニメーションの状態を描画します。  
 必ず描画（コマンドリストの定義）のタイミングで1回呼び出す必要があります（1つのEntityのインスタンスで複数回呼ばないでください）。  
 
-SpriteStudio6::TypeDrawCommandList型は、NintendoSwitch環境においては、「nn::gfx::CommandBuffer*」型をvoid*にキャストしたものです。  
-
 <br />
 
 ----
