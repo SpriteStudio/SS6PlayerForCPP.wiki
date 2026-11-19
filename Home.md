@@ -4,6 +4,8 @@
 > <https://github.com/cri-middleware/SSPlayerForWgpu>
 >
 > 移行の手順は [SS6Player for CPP からの移行](https://cri-middleware.github.io/SSPlayerForWgpu/ja/migration/from-ss6-cpp/) を参照してください。アセットの `.sspj` からの再変換と、ホストコードの書き換えが必要です。
+>
+> プラットフォームごとの Player とツールは [SpriteStudio Docs](https://cri-middleware.github.io/SpriteStudio-Docs/ja/) を参照してください。
 
 # SpriteStudio 6 Player for CPP
 
