@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> 後継の **SpriteStudio Player for wgpu** へ移行してください。C / C++ からは C API で使えます（[C / C++ ではじめる](https://cri-middleware.github.io/SSPlayerForWgpu/ja/start/cpp/)）。
+>
+> <https://github.com/cri-middleware/SSPlayerForWgpu>
+>
+> 移行の手順は [SS6Player for CPP からの移行](https://cri-middleware.github.io/SSPlayerForWgpu/ja/migration/from-ss6-cpp/) を参照してください。アセットの `.sspj` からの再変換と、ホストコードの書き換えが必要です。
+
 # SpriteStudio 6 Player for CPP
 
 ## <a name="about">概要
@@ -61,8 +68,7 @@ SpriteStudio 6 Player for CPP は、OPTPiX SpriteStudio 6 で制作したアニ�
 
 ## <a name="inquiry">お問い合わせ
 
-ご質問、ご要望、不具合のご報告は [Issues](../issues) に投稿してください。  
-非公開でのお問い合わせを希望される場合は、[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
+ご質問、ご要望、不具合のご報告は [ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
 再現データなどの送付が必要な場合も、上記ヘルプセンター経由でファイルを送信してください。
 
 ========================================================

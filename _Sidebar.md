@@ -1,3 +1,7 @@
+### 後継
+- [SpriteStudio Player for wgpu](https://github.com/cri-middleware/SSPlayerForWgpu)
+- [SS6Player for CPP からの移行](https://cri-middleware.github.io/SSPlayerForWgpu/ja/migration/from-ss6-cpp/)
+
 ### はじめに
 - [概要](Home#about)
 - [ライセンス](Home#license)
